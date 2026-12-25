@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b342b">
+  <meta name="description" content="Сыграйте в дурака с друзьями по ссылке или с ботами. Подкидной, переводной и простой. От 2 до 6 игроков.">
+  <title>Дурак · Карточная игра</title>
+  <link rel="icon" href="./assets/spade.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./table.css">
+  <link rel="preload" as="font" type="font/woff2" href="./assets/display-cyrillic.woff2" crossorigin>
+  <link rel="preload" as="image" href="./assets/jester.webp">
+  <script defer src="./vendor/peerjs.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <header id="bar"></header>
+  <main id="screen"></main>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Чтобы играть, включите JavaScript.</noscript>
+</body>
+</html>
